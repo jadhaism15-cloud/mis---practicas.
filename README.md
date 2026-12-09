@@ -1,1 +1,1 @@
-# mis---practicas.
+Esta es mi segunda práctica de GitHub.
