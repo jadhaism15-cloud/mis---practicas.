@@ -1,1 +1,3 @@
-Esta es mi segunda práctica de GitHub.
+
+Estoy aprendiendo GitHub y sus herramientas.
+
